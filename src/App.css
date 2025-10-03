@@ -1,0 +1,70 @@
+/* --- ESTILOS GLOBALES (de index.css) --- */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f4f4f9;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* --- ESTILOS DE LA APLICACIÓN (de App.css) --- */
+h2 {
+  color: #333;
+}
+
+/* -- LA SOLUCIÓN PARA QUE QUEDE "TIESO" -- */
+.app-container {
+  display: grid; /* Cambiamos a Grid */
+  grid-template-columns: 400px 1fr; /* Columna 1: 400px fijos. Columna 2: el resto del espacio */
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: flex-start;
+}
+/* -- FIN DE LA SOLUCIÓN -- */
+
+.form-column, .list-column {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; color: #555; }
+.form-group input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+.btn { width: 100%; padding: 10px; border: none; border-radius: 4px; color: white; font-size: 16px; cursor: pointer; margin-top: 10px; }
+.btn-register { background-color: #28a745; }
+.btn-cancel { background-color: #17a2b8; }
+
+.student-list { margin-top: 20px; }
+.list-header, .list-row { display: grid; grid-template-columns: 1fr 1fr 1fr 2fr 1fr 1.5fr; gap: 10px; padding: 10px 5px; border-bottom: 1px solid #eee; align-items: center; }
+.list-header { font-weight: bold; }
+.list-row span { font-size: 14px; }
+.action-buttons { display: flex; gap: 5px; }
+.action-buttons button { padding: 5px 10px; border: none; border-radius: 4px; color: white; cursor: pointer; }
+.btn-edit { background-color: #007bff; }
+.btn-delete { background-color: #dc3545; }
+
+.lista-vacia {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  margin-top: 20px;
+}
